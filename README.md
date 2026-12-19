@@ -39,14 +39,16 @@ Global and Aurora are unverified for this build. Choose Full or Lite. Standalone
 运行时采用 AGPL-3.0-only。配套源码、许可和第三方声明见 GitHub 正式发行包。  
 Runtime licensed under AGPL-3.0-only. See the matching source archive, LICENSE.txt and THIRD-PARTY-NOTICES.txt in the GitHub release.
 
-## 反馈 / Feedback
+## 社区与反馈 / Community
+
+**QQ 群 / QQ Group**　`1101685829`　·　[GitHub · acan](https://github.com/Acanddd)
 
 [在 GameBanana 留言 / Comment on GameBanana](https://gamebanana.com/mods/740639) · 请附区服、游戏版本、包名及复现步骤。  
 Include your region, game version, ZIP name and steps to reproduce.
 
 ---
 
-**[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
+**[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/acan-NTE-Mods)**  
 [Draco All Characters Ride](https://gamebanana.com/mods/737767) · [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088) · [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419) · [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
