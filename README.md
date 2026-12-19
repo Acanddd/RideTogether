@@ -1,25 +1,25 @@
-[![Ride Together](./cover.svg)](https://gamebanana.com/mods/740639)
+[![Ride Together](./acan-skyline.svg)](https://gamebanana.com/mods/740639)
 
-# [Ride Together | 载具同乘](https://gamebanana.com/mods/740639)
+## [Ride Together | 载具同乘](https://gamebanana.com/mods/740639)
 
-[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+**[↓ 下载 / Download · 1.3.5](https://github.com/Acanddd/RideTogether/releases/download/v1.3.5/RideTogether-Full-1.3.5.zip)**　 ·　[GameBanana](https://gamebanana.com/mods/740639)　 ·　[发行说明 / Release notes](https://github.com/Acanddd/RideTogether/releases/tag/v1.3.5)
 
 [![Ride Together | 载具同乘](https://images.gamebanana.com/img/ss/mods/6af8bf45a01e7.jpg)](https://gamebanana.com/mods/740639)
 
 用当前角色驾驶，按车辆保存乘员、座位和时装。  
 Drive as your current character and save a crew and outfits for each vehicle.
 
-## 下载 / Downloads
+<details>
+<summary>文件名与校验 / Files and checksums</summary>
 
-| 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
+| 平台 / Platform | 版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/mods/740639) | 1.3.5 | `ridetogether-full-135.zip` |
 | [GitHub ↗](https://github.com/Acanddd/RideTogether/releases/download/v1.3.5/RideTogether-Full-1.3.5.zip) | 1.3.5 | `RideTogether-Full-1.3.5.zip` |
 
-[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/RideTogether/releases/tag/v1.3.5)
+[SHA-256](https://github.com/Acanddd/RideTogether/releases/download/v1.3.5/SHA256SUMS.txt) · [acan](https://gamebanana.com/members/6058547)
 
-按文件名选择附件。页面版本号可能与包名不同。  
-Match the filename above when the page version differs.
+</details>
 
 ## 安装 / Installation
 
