@@ -10,6 +10,9 @@ Drive as your current character and save a crew and outfits for each vehicle.
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
 | [GameBanana ↗](https://gamebanana.com/dl/1940040) | 1.3.5 | `ridetogether-full-135.zip` |
+| [GitHub ↗](https://github.com/Acanddd/RideTogether/releases/download/v1.3.5/RideTogether-Full-1.3.5.zip) | 1.3.5 | `RideTogether-Full-1.3.5.zip` |
+
+[发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/RideTogether/releases/tag/v1.3.5)
 
 按文件名选择附件。页面版本号可能与包名不同。  
 Match the filename above when the page version differs.
@@ -29,8 +32,8 @@ Global and Aurora are unverified for this build. Choose Full or Lite. Standalone
 4. 先核对冲突项，再按包内说明设置 Anomaly 的「强制加载冲突模组」。启动后从手机菜单或主键盘 `=` 打开面板，按 `Esc` 关闭。  
    Review conflicts before enabling Anomaly’s force-load option. Open the panel from the phone or with `=`. Close with `Esc`.
 
-运行时采用 AGPL-3.0-only。许可和第三方声明见包内文件。  
-Runtime licensed under AGPL-3.0-only. See LICENSE.txt and THIRD-PARTY-NOTICES.txt in the package.
+运行时采用 AGPL-3.0-only。配套源码、许可和第三方声明见 GitHub 正式发行包。  
+Runtime licensed under AGPL-3.0-only. See the matching source archive, LICENSE.txt and THIRD-PARTY-NOTICES.txt in the GitHub release.
 
 ## 反馈 / Feedback
 
@@ -39,7 +42,7 @@ Include your region, game version, ZIP name and steps to reproduce.
 
 ---
 
-**More from Acanddd**  
-[Draco](https://gamebanana.com/dl/1940026) · [Taycan Elyms](https://gamebanana.com/dl/1940032) · [Tinsley as Linko](https://gamebanana.com/dl/1940031) · [Spyder Roof](https://gamebanana.com/dl/1941540)
+**[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
+[Draco](https://github.com/Acanddd/Draco-AllCharacters-Ride) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
