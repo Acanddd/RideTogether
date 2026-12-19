@@ -1,6 +1,10 @@
-![Ride Together](./cover.svg)
+[![Ride Together](./cover.svg)](https://gamebanana.com/mods/740639)
 
-# 载具同乘 · Ride Together
+# [Ride Together | 载具同乘](https://gamebanana.com/mods/740639)
+
+[acan](https://gamebanana.com/members/6058547) · [全部作品 / All mods](https://github.com/Acanddd/NTE-Mods)
+
+[![Ride Together | 载具同乘](https://images.gamebanana.com/img/ss/mods/6af8bf45a01e7.jpg)](https://gamebanana.com/mods/740639)
 
 用当前角色驾驶，按车辆保存乘员、座位和时装。  
 Drive as your current character and save a crew and outfits for each vehicle.
@@ -9,7 +13,7 @@ Drive as your current character and save a crew and outfits for each vehicle.
 
 | 平台 / Platform | 包版本 / Build | 玩家包 / Player ZIP |
 | :--- | :--- | :--- |
-| [GameBanana ↗](https://gamebanana.com/dl/1940040) | 1.3.5 | `ridetogether-full-135.zip` |
+| [GameBanana ↗](https://gamebanana.com/mods/740639) | 1.3.5 | `ridetogether-full-135.zip` |
 | [GitHub ↗](https://github.com/Acanddd/RideTogether/releases/download/v1.3.5/RideTogether-Full-1.3.5.zip) | 1.3.5 | `RideTogether-Full-1.3.5.zip` |
 
 [发布说明与 SHA-256 校验 / Release notes and checksums](https://github.com/Acanddd/RideTogether/releases/tag/v1.3.5)
@@ -43,6 +47,6 @@ Include your region, game version, ZIP name and steps to reproduce.
 ---
 
 **[全部作品 / All NTE Mods ↗](https://github.com/Acanddd/NTE-Mods)**  
-[Draco](https://github.com/Acanddd/Draco-AllCharacters-Ride) · [Taycan Elyms](https://github.com/Acanddd/Taycan-Elyms) · [Tinsley as Linko](https://github.com/Acanddd/Tinsley-As-Linko) · [Spyder Roof](https://github.com/Acanddd/918-Spyder-Roof)
+[Draco All Characters Ride](https://gamebanana.com/mods/737767) · [Taycan Elyms Livery | 曳尔沐涂装](https://gamebanana.com/mods/737088) · [Tinsley As Linko | 汀思黎替换灵可](https://gamebanana.com/mods/757419) · [Remove 918 Spyder Roof Fade](https://gamebanana.com/mods/743445)
 
 <sub>Neverness to Everness · Unofficial fan mod · 游戏资源权利归各自权利人所有。All game assets belong to their respective owners.</sub>
